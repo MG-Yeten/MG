@@ -4,7 +4,7 @@ QQ群号:783894955
 I will post updates for the MG Browser here.
 QQ Group Number: 783894955
 Welcome to join us and contribute to this project.
-版权所有 (c) 2026 dongzhuoran2356
+版权所有 (c) 2026 MG-Yeten
  
 特此免费授予获得本软件以及相关文档文件（下称“本软件”）副本的任何人无限制使用本软件的权利，包括但不限于使用、复制、修改、合并、发布、分发、再许可、出售本软件副本；同时允许得到本软件的其他人拥有以上权利，前提满足下面这条：
  
